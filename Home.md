@@ -1,8 +1,6 @@
 Welcome to the smashTest wiki!
 
 
-Welcome to the IBPlayer wiki!
-
 ## Table of Contents
   * [App Design](#app-design)
     * [Objective](#objective)
